@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>México en el Mundial 2026 - Pasión y Orgullo</title>
+    <style>
+        /* --- VARIABLES DE COLOR (Bandera de México) --- */
+        :root {
+            --verde-mex: #006341;
+            --blanco-mex: #FFFFFF;
+            --rojo-mex: #C8102E;
+            --dorado-det: #D4AF37;
+            --oscuro-bg: #111111;
+            --gris-suave: #f4f4f4;
+        }
+
+        /* --- ESTILOS GENERALES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--oscuro-bg);
+            color: var(--blanco-mex);
+            overflow-x: hidden;
+        }
+
+        /* --- MENÚ DE NAVEGACIÓN --- */
+        header {
+            background-color: rgba(0, 99, 65, 0.95); /* Verde con transparencia */
+            border-bottom: 4px solid var(--rojo-mex);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo-nav {
+            height: 50px;
+            object-fit: contain;
+        }
+
+        nav a {
+            color: var(--blanco-mex);
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-left: 20px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--dorado-det);
+        }
+
+        /* --- SECCIÓN HERO (PRINCIPAL) --- */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 120px 20px 60px 20px;
+            /* Reemplaza 'Gemini_Generated_Image_39db5j39db5j39db.png' con la ruta correcta si lo descargas */
+            background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(17, 17, 17, 0.95)), 
+                        url('Gemini_Generated_Image_39db5j39db5j39db.png') no-repeat center center/cover;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        .main-logo {
+            max-width: 320px;
+            width: 100%;
+            margin-bottom: 25px;
+            filter: drop-shadow(0px 5px 15px rgba(0,0,0,0.6));
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            color: var(--blanco-mex);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .hero h1 span {
+            color: var(--rojo-mex);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            color: #ddd;
+        }
+
+        .btn-principal {
+            display: inline-block;
+            background-color: var(--rojo-mex);
+            color: var(--blanco-mex);
+            padding: 15px 35px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-radius: 50px;
+            border: 2px solid var(--dorado-det);
+            transition: transform 0.3s, background-color 0.3s;
+            box-shadow: 0 5px 15px rgba(200, 16, 46, 0.4);
+        }
+
+        .btn-principal:hover {
+            transform: scale(1.05);
+            background-color: var(--verde-mex);
+        }
+
+        /* --- SECCIÓN INFO / FIXTURE --- */
+        .info-section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            text-transform: uppercase;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: var(--verde-mex);
+            margin: 10px auto 0 auto;
+        }
+
+        .tarjetas-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .tarjeta {
+            background-color: #1f1f1f;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            border-top: 5px solid var(--verde-mex);
+            transition: transform 0.3s;
+        }
+
+        .tarjeta:nth-child(2) {
+            border-top-color: var(--blanco-mex);
+        }
+
+        .tarjeta:nth-child(3) {
+            border-top-color: var(--rojo-mex);
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-10px);
+        }
+
+        .tarjeta h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--dorado-det);
+        }
+
+        /* --- FOOTER (PIE DE PÁGINA) --- */
+        footer {
+            background-color: #0a0a0a;
+            text-align: center;
+            padding: 30px 20px;
+            border-top: 1px solid #333;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        footer span {
+            color: var(--verde-mex);
+            font-weight: bold;
+        }
+
+        /* --- ANIMACIÓN --- */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* --- RESPONSIVO --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .hero p { font-size: 1rem; }
+            .nav-container { flex-direction: column; gap: 15px; }
+            nav a { margin: 0 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <img src="Gemini_Generated_Image_39db5j39db5j39db.png" alt="Logotipo México Selección 2026" class="logo-nav">
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#seleccion">Selección</a>
+                <a href="#partidos">Partidos</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <img src="Gemini_Generated_Image_39db5j39db5j39db.png" alt="Logotipo Oficial México 2026" class="main-logo">
+            <h1>Pasión y Orgullo <span>Tricolor</span></h1>
+            <p>Acompaña a la Selección Mexicana en su camino a la gloria en la Copa del Mundo 2026. ¡Nuestra casa, nuestra fiesta!</p>
+            <a href="#partidos" class="btn-principal">Ver Calendario de Partidos</a>
+        </div>
+    </section>
+
+    <section id="partidos" class="info-section">
+        <h2 class="section-title">El Camino de la Selección</h2>
+        <div class="tarjetas-container">
+            
+            <div class="tarjeta">
+                <h3>Estadios Sedes</h3>
+                <p>México albergará la máxima fiesta del fútbol en recintos históricos como el Estadio Azteca, Estadio Akron y Estadio BBVA.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>La Afición</h3>
+                <p>El jugador número 12 se hará sentir. Prepara tu camiseta verde, tu sombrero de charro y hagamos vibrar cada estadio.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Próximos Encuentros</h3>
+                <p>Mantente al tanto de las fechas oficiales, rivales y horarios de nuestra selección en la fase de grupos del Mundial.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Promoción Selección Mexicana. Sitio web para fanáticos del Mundial 2026.</p>
+        <p>Hecho con <span>Pasión y Orgullo</span>.</p>
+    </footer>
+
+</body>
+</html>
